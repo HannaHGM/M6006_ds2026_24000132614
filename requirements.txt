@@ -9,3 +9,4 @@ requests
 seaborn
 plotly
 shinywidgets
+statsmodels
