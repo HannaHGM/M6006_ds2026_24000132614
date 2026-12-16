@@ -36,6 +36,8 @@ I will use mean absolute error to evaluate the accuracy of predicted positions. 
 
 Models performance will be compared to establish to what extent qualifying position predicts finishing position and how much introducing circuit-level data influences these predictions.
 
+### Changes to analysis plan
+I introduced a logistic regression to start to investigate potential selection bias (see notebook 02.1). I also included driver, constructor and grid positions into the multiple regression model as additional features instead of circuit specific info. A random forest model was also used as a more complex model of potential non-linear relationships, as well as cross-validation for all models.
 
 ## How to run this
 
@@ -50,5 +52,5 @@ From the repository root: create and activate a virtual environment, download th
 
 - - **Tool:** ChatGPT
 - **Model:** GPT-6 and 6.1, OpenAI
-- **Used for:** Recommendations for structuring notebooks and file tree, debugging discrepancies in merged tables, and assistance with debugging creating plots for the shiny app, including looking up syntax.
+- **Used for:** Recommendations for structuring notebooks and file tree, debugging discrepancies in merged tables, and assistance with debugging creating plots for the shiny app, including looking up syntax, generation of a graph for visual purposes for the presentation (not included in the notebook)and scoping for which models to chose. 
 - **Not used for:** Writing any code or text included in the final output. 
